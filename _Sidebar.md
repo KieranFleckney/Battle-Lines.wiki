@@ -1,4 +1,4 @@
-## Config
+## Configs
 
 [BattleLine](Config)  
 [Clash Mode](Clash-Mode)  
