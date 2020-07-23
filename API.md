@@ -5,7 +5,7 @@ The BatteLines object/class is how you interact with the library.
 Grid object. Grid Object Values:  
 - **Rows**: Number of rows  
 - **Columns**: Number of columns  
-- **Cells**: a  2d array of all cell objects in the grid.  
+- **Cells**: A 2d array of all cell objects in the grid.  
 
 **Seed**  
 Current Seed. Changing this will **not** update the seed.
