@@ -1,9 +1,9 @@
 You are able to pass in a custom renderer when you create the BattleLines Object. This allows you to renderer the pattern in any way you would like. I will provide example for both Typescript and Javascript.  
-- [Typescript](Typescript)
-- [Javascript](Javascript)
-- [Standard Config Values](Standard-Config-Values)
-- [Grid](Grid)
-- [Cell](Cell)
+- [Typescript](#Typescript)
+- [Javascript](#Javascript)
+- [Standard Config Values](#Standard-Config-Values)
+- [Grid](#Grid)
+- [Cell](#Cell)
 
 
 ### Typescript
@@ -16,7 +16,7 @@ interface IRenderer {
     Export(opt?: any): any;
 }
 ```
-The Constructor takes a parameter of "any".  This value is the config which is passed in when creating the BattleLines object. Some values are added to your config no matter what, See this [section](Standard-Config-Values).
+The Constructor takes a parameter of "any".  This value is the config which is passed in when creating the BattleLines object. Some values are added to your config no matter what, See this [section](#Standard-Config-Values).
 
 See the implentation of the TextRenderer Below:
 ```ts
