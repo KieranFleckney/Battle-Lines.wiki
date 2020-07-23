@@ -18,7 +18,7 @@ interface IRenderer {
 ```
 The Constructor takes a parameter of "any".  This value is the config which is passed in when creating the BattleLines object. Some values are added to your config no matter what, See this [section](#Standard-Config-Values).
 
-See the implentation of the TextRenderer Below:
+See the implentation of the TextRenderer below:
 ```ts
 class TextRenderer implements IRenderer {
     constructor(config: any) {
@@ -52,8 +52,69 @@ class TextRenderer implements IRenderer {
 ```
 
 ### Javascript
+To created a custom renderer in Javascript you will need created a class object
 
+The Constructor takes a parameter which is the config.  The config is passed in when creating the BattleLines object. Some values are added to your config no matter what, See this [section](#Standard-Config-Values).
+
+See the implentation of the TextRenderer as Javascript below:
+```js
+class TextRenderer {
+    constructor(config) {
+        if (config) {
+            console.log(config);
+        }
+    }
+
+    Draw(points) {
+        for (const row of points) {
+            let currentLine = '';
+            for (const point of row) {
+                if (point.Type === 1) {
+                    currentLine += '+';
+                }
+                else if (point.Type === 2) {
+                    currentLine += '-';
+                }
+                else if (point.Type === 0) {
+                    currentLine += '?';
+                }
+                else {
+                    currentLine += '|';
+                }
+            }
+            console.log(currentLine);
+        }
+    }
+
+    Export() {
+        console.log('Nothing to export :(');
+    }
+}
+```
 ### Standard Config Values
-
+When the renderer object is created it passes the rendererconfig to allow user settings to be passed to the renderer. However some default are add to this also.  
+- **Width** from [config](Config)
+- **Height** from [config](Config)
+- **CellSize** from [config](Config)
+- **Horizontal** from [config](Config)
+- **Random** object "[SeedRand](#SeedRand)" generate random numbers using the seed. 
 ### Grid
+Grid object holds the pattern which has been generated.
+- **Rows** Number of rows
+- **Columns** Number of Columns
+- **Cells** 2d array of [cells](#Cell)
 ### Cell
+- **X** position on grid
+- **Y** position on grid
+- **Type** the type of cell
+
+**Cell Types**  
+- 0 = BattleGround
+- 1 = Victory
+- 2 = Defeat
+### SeedRand
+SeedRand allows you to generate numbers using the current seed. This allows users to regenerate a pattern with a certain seed.  
+  
+You can use set the min and max values that can be generated with .Min & .Max variables.  
+  
+Then you can call .Next() to get the next number.
