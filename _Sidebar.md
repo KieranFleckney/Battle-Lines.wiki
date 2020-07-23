@@ -17,4 +17,4 @@
 ## Custom Modes & Renderers
 
 [Custom Mode](Custom-Mode)  
-[Custom Mode](Custom-Mode)  
+[Custom Renderer](Custom-Renderer)  
