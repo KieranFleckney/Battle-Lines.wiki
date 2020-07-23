@@ -7,5 +7,5 @@
 
 ### Renderers
 
-[Text Renderer])(Text-Renderer)  
-[Canvas Renderer])(Canvas-Renderer)  
+[Text Renderer](Text-Renderer)  
+[Canvas Renderer](Canvas-Renderer)  
