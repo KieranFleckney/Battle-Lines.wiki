@@ -1,6 +1,6 @@
 ## Config
 
-[BattleLine Config](Config)
-[ClashMode Config](ClashMode)
-[ScatterMode Config](ScatterMode)
-[PincerMode Config](PincerMode)
+[BattleLine Config](Config)  
+[ClashMode Config](Clash Mode)  
+[ScatterMode Config](Scatter Mode)  
+[PincerMode Config](Pincer Mode)  
