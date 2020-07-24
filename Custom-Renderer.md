@@ -54,7 +54,17 @@ class TextRenderer implements IRenderer {
 ### Javascript
 To created a custom renderer in Javascript you will need created a class object
 
-The Constructor takes a parameter which is the config.  The config is passed in when creating the BattleLines object. Some values are added to your config no matter what, See this [section](#Standard-Config-Values).
+#### Constructor():
+**Parameters**  
+object - config is passed in when creating the BattleLines object. Allows users to pass in data. Some values are added to your config no matter what, See this [section](#Standard-Config-Values).  
+
+#### Draw():
+**Parameters**  
+2d Array - a 2d array which holds all the cell objects from the grid.
+
+#### Export():
+**Parameters**  
+any - When you call BattleLines.Export(args) the args are passed into this function.  
 
 See the implentation of the TextRenderer as Javascript below:
 ```js
