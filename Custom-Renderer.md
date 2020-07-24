@@ -102,7 +102,7 @@ class TextRenderer {
 }
 ```
 ### Standard Config Values
-When the renderer object is created it passes the rendererconfig to allow user settings to be passed to the renderer. However some default are add to this also.  
+When the renderer object is created it passes the rendererconfig to allow user settings to be passed to the renderer. However some defaults are added to this also.  
 - **Width** from [config](Config)
 - **Height** from [config](Config)
 - **CellSize** from [config](Config)
@@ -125,6 +125,6 @@ Grid object holds the pattern which has been generated.
 ### SeedRand
 SeedRand allows you to generate numbers using the current seed. This allows users to regenerate a pattern with a certain seed.  
   
-You can use set the min and max values that can be generated with .Min & .Max variables.  
+You can set the min and max values that can be generated with .Min & .Max variables.  
   
 Then you can call .Next() to get the next number.
