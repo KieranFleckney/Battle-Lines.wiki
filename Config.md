@@ -30,7 +30,7 @@
       100,
       100,
       10,
-      BattleLines.ClashMode,
+      BattleLines.ScatterMode,
       {
           BattleFieldSize: 5,
       },
