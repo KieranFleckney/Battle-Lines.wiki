@@ -18,55 +18,21 @@ interface IMode {
 The Constructor takes a parameter of "any".  This value is the config which is passed in when creating the BattleLines object. Some values are added to your config no matter what, See this [section](#Standard-Config-Values).
 
 ### Javascript
-To created a custom renderer in Javascript you will need created a class object
+To created a custom mode in Javascript you will need created a class object
 
 #### Constructor():
 **Parameters**  
 object - config is passed in when creating the BattleLines object. Allows users to pass in data. Some values are added to your config no matter what, See this [section](#Standard-Config-Values).  
 
-#### Draw():
+#### Battle():
+This is called to calculate the pattern. Do what ever you need to do with the grid to generate the pattern. **Highly Recommend** to use the Random object if you need random numbers. This allows user to regenerate the same pattern with a seed.
+
 **Parameters**  
-2d Array - a 2d array which holds all the cell objects from the grid.
+Grid Object - The grid holds the 2d array of cells which need to be updated to make the desired pattern.
 
-#### Export():
-**Parameters**  
-any - When you call BattleLines.Export(args) the args are passed into this function.  
+**Return**  
+Grid Object - you need to return the grid object.
 
-See the implentation of the TextRenderer as Javascript below:
-```js
-class TextRenderer {
-    constructor(config) {
-        if (config) {
-            console.log(config);
-        }
-    }
-
-    Draw(points) {
-        for (const row of points) {
-            let currentLine = '';
-            for (const point of row) {
-                if (point.Type === 1) {
-                    currentLine += '+';
-                }
-                else if (point.Type === 2) {
-                    currentLine += '-';
-                }
-                else if (point.Type === 0) {
-                    currentLine += '?';
-                }
-                else {
-                    currentLine += '|';
-                }
-            }
-            console.log(currentLine);
-        }
-    }
-
-    Export() {
-        console.log('Nothing to export :(');
-    }
-}
-```
 ### Standard Config Values
 When the mode object is created it passes the modeconfig to allow user settings to be passed to the renderer. However some defaults are added to this also.  
 - **Random** object "[SeedRand](#SeedRand)" generate random numbers using the seed. 
