@@ -1,3 +1,5 @@
+[Home](Home)
+
 ## Configs
 
 [BattleLine](Config)  
